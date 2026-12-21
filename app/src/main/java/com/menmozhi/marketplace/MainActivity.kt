@@ -162,7 +162,7 @@ class MainActivity : ComponentActivity() {
         val search = EditText(this).apply {
             hint = "Search products, stores and categories"
             textSize = 13f
-            singleLine = true
+            setSingleLine(true)
             setTextColor(Color.rgb(35, 48, 72))
             setHintTextColor(Color.rgb(145, 155, 173))
             background = null
