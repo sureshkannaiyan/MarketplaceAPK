@@ -32,7 +32,7 @@ class MainActivity : ComponentActivity() {
     private lateinit var homeView: View
     private var pendingFileChooser: ValueCallback<Array<Uri>>? = null
     private var pendingWebPermission: android.webkit.PermissionRequest? = null
-    private val baseUrl = "https://retail.menmozhi.com"
+    private val baseUrl = "https://vktsilksandsarees.in"
 
     private val filePicker = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
         val callback = pendingFileChooser
@@ -102,7 +102,7 @@ class MainActivity : ComponentActivity() {
             cacheMode = WebSettings.LOAD_DEFAULT
             mediaPlaybackRequiresUserGesture = false
             mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
-            userAgentString = userAgentString + " MenmozhiMarketplaceAndroid/1.0"
+            userAgentString = userAgentString + " VKTSilksAndroid/1.0"
         }
         webView.webViewClient = object : WebViewClient() {
             override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
