@@ -5,7 +5,7 @@
 
     <application
         android:allowBackup="true"
-        android:label="Menmozhi Marketplace"
+        android:label="VKT Silks & Sarees"
         android:icon="@drawable/ic_launcher"
         android:roundIcon="@drawable/ic_launcher"
         android:theme="@style/AppTheme"
